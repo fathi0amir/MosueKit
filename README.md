@@ -132,3 +132,9 @@ supervision. The human set the requirements, tested builds on Windows and
 reported problems; Claude wrote the code and documentation and cross-compiled
 the builds. Claude could not run the program on Windows itself, and there are no
 automated tests. Review the source before relying on it.
+
+## License
+
+MouseKit is released under the [Unlicense](LICENSE), placing it in the public
+domain where possible. You are free to use, modify, and redistribute it for any
+purpose. It is provided "as is", without warranty; see the license for details.
