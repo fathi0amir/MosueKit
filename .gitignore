@@ -1,0 +1,10 @@
+/target/
+/mousekit.cfg
+
+# Windows debug symbols
+*.pdb
+
+# Operating system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
